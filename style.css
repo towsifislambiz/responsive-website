@@ -1,0 +1,513 @@
+*{
+    margin: 0px ;
+    padding: 0px;
+    box-sizing: border-box;
+     font-family: "Merriweather", serif;
+     text-transform: capitalize;
+}
+
+.all-content{
+    background: #f7f5f2;
+}
+
+html::-webkit-scrollbar-track{
+    background: transparent;
+}
+
+html::-webkit-scrollbar-thumb{
+    background: #b3754d;
+    border-radius: 10px;
+}
+
+html::-webkit-scrollbar{
+    width: 10px;
+    transition: .5s;
+}
+
+/* navber stat */
+#navber{
+    background: #b3754d;
+}
+
+#logo img{
+    border-radius: 10px;
+ margin-left: 40px;
+}
+
+.navber-nav{
+    margin-left: 50px;
+}
+
+.nav-item .nav-link{
+    color: black;
+    margin-left: 10px;
+    font-weight: bold;
+    transition: .5s;
+}
+
+.nav-item .nav-link:hover{
+    background: #f7f5f2;
+    border-radius: 5px;
+    color: black;
+}
+
+#navber .container-fluid .d-flex .nav-button{
+    background: black;
+    color: white;
+    border: 1px solid white;
+    transition: .5s;
+    border-radius: 5px;
+     font-family: "Merriweather", serif;
+}
+#navber .container-fluid .d-flex .nav-button:hover{
+background: white;
+color: black;
+border-color: black;
+}
+/* navber end */
+
+
+
+/* home section start */
+.home{
+    width: 100%;
+    
+background-image:url(./image/bc3.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: 88%;
+}
+
+.home .content{
+    padding-top: 210px;
+    margin-left: 56px;
+}
+
+.home .content h3{
+    font-size: 50px;
+    color: white;
+ 
+}
+.home .content p{
+    font-size: 16px;
+    margin-top: 10px;
+    color: white;
+}
+
+.home .content #btn{
+    width: 150px;
+    height: 36px;
+    margin-top: 20px;
+    background: white;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    transition: .5s ease;
+    cursor: pointer;
+    margin-bottom: 200px;
+}
+
+.home .content #btn:hover{
+    background: #b3754d;
+    color: white;
+}
+
+/* home section end */
+
+/* about section start */
+.about{
+    width: 100%;
+    margin-top: 150px;
+    
+}
+.about .container{
+    padding-top: 70px;
+}
+
+.heading{
+    text-align: center;
+    margin-bottom: 50px;
+    color: black;
+    font-size: 30px;font-weight: bold;
+}
+
+.heading span{
+    color: #b3754d;
+}
+
+.about .card  img{
+    border-radius: 15px;
+    
+}
+.about .card  img{
+    border-radius: 15px;
+    
+}
+.about #about-btn{
+    width: 200px;
+    height: 36px;
+    background: transparent;
+    border: 2px solid #b3754d;
+    color: #b3754d;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.about #about-btn:hover{
+    background-color: #b3754d;
+    color: white;
+}
+
+@media (min-width:576px) and (max-width:767.99px){
+    .about p{
+        font-size: 15px;
+        font-weight: 400;
+        width: 500px;
+    }
+    .about{
+        height: 120vh;
+    }
+}
+
+@media (min-width:768px) and (max-width:991.99px){
+    .about p{
+        font-size: 20px;
+        font-weight: 600;
+    }
+}
+
+@media (min-width:320px) and (max-width:575.99px){
+    .about p{
+        font-size: 10px;
+        font-weight: 700;
+    }
+        .about{
+        height: 120vh;
+    }
+}
+
+
+@media (min-width:992px) and (max-width:1199.99px){
+    .about h3{
+        font-size: 35px;
+        font-weight: 700;
+    }
+        .about{
+        height: 120vh;
+    }
+    
+    p{
+        font-size: 20px;
+        font-weight: 800;
+    }
+}
+
+
+
+
+/* about section end */
+
+
+
+
+/* top card start */
+.top-cards{
+    width: 100%;
+    background: #f7f5f2;
+    padding-bottom: 60px;
+    margin-top: 300px;
+}
+
+.heading2{
+    color: black;
+    text-align: center;
+    font-size: 30px;
+font-weight: bold;
+}
+
+.heading2 span{
+    color: #b3754d;
+}
+.top-cards .container{
+    margin-top: 30px;
+}
+
+
+.top-cards .card {
+    border-radius: 10px;
+    width: 350px;
+    height: 180px;
+    transition: .4s;
+    cursor: pointer;
+    margin-bottom: 50px;
+}
+.top-cards .card img{
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+}
+.top-cards .card:hover{
+  
+    transform: scale(1.0999);
+}
+
+
+/* top card end */
+
+
+/* menu card start */
+.menu h1{
+    text-align: center;
+}
+
+.menu h1 span{
+    color: #b3754d;
+    text-transform: lowercase;
+}
+
+#menu-cards .card{
+    width: 270px;
+    height: 180px; 
+    border-radius: 20px;
+ margin-top: 60px;
+margin-bottom: 20px;
+transition: .5s;
+}
+
+#menu-cards .card:hover{
+    transform: translateY(-20px);
+}
+
+#menu-cards .card img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+
+#menu-cards .card-body h3{
+    font-size: 24px;
+     font-family: "Merriweather", serif;
+     font-weight: bold;
+     color: #b3754d;
+     text-align: center;
+}
+#menu-cards .card-body p{
+    cursor: pointer;
+    text-align: center;
+}
+
+
+
+
+
+
+/* menu card end */
+
+
+
+/* product section start */
+.product{
+margin-top: 200px;
+}
+.heading4 h1 span{
+    color: #b3754d;
+}
+.product .underline{
+    width: 1100px;
+    height: 4px;
+    background: #d6986e;
+    margin-bottom: 30px;
+}
+
+
+.heading4 h1{
+font-size: 60px;
+color: black;
+font-weight: bold;
+text-align: center;
+margin-bottom: 20px;
+}
+
+
+
+.product-cards .card{
+    width: 320px;
+    height: 250px;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.product-cards .card::after{
+    width: 320px;
+    height: 250px;
+    background: transparent;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    content: "";
+    transition:.5s;
+}
+
+.product-cards .card:hover::after{
+    background: rgba(0, 0, 0, 0.13);
+    top: 0%;
+}
+
+
+.product-cards .card img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.product-cards .card-text{
+    margin-bottom: 40px;
+}
+
+
+.product-cards .card-text h3{
+    text-align: center;
+}
+
+.product-cards .card-text p{
+    text-align: center;
+}
+
+
+@media (min-width:576px) and (max-width:767.99px){
+    .product .underline{
+        width: 500px;
+    }
+}
+
+
+@media (min-width:768px) and (max-width:991.99px){
+    .product .underline{
+        width: 700px;
+    }
+}
+
+
+@media (min-width: 992px ) and (max-width:1199.99px){
+    .product .underline{
+        width: 900px;
+    }
+}
+
+
+ @media (min-width: 320px ) and (max-width:575.99px){
+    .product .underline{
+        width: 350px;
+    }
+}
+ 
+
+/* product section end */
+
+
+
+/* contact start */
+
+.contact{
+   padding-top: 70px;
+}
+.contact .container{
+    background: linear-gradient(90deg, white 80%, #b3754d 20%);
+    border-radius: 10px;
+}
+
+.heading5 h1{
+font-size: 36px;
+font-weight: bold;
+margin-top: 70px;
+
+}
+
+.heading5 h1 span{
+    color: #d6986e;
+}
+
+
+.contact p{
+    font-weight: bold;
+    font-size: 13px;
+    color: black;
+    width: 550px;
+}
+
+.contact input{
+width: 360px;
+border: none;
+border-bottom: 1px solid #b3754d;
+margin-bottom: 20px;
+margin-top: 15px;
+}
+
+.contact-btn{
+ width: 200px;
+ height: 36px;
+ background: #b3754d;
+ color: white;
+ margin-top: 30px;
+ font-weight: bold;
+ cursor: pointer;
+border-radius: 10px;
+transition: .5s;
+}
+.contact-btn:hover{
+    font-family: "Merriweather", serif;
+    color: black;
+    background: wheat;
+
+}
+
+#col{
+    width:40%;
+    background: black;
+    margin-top: 78px;
+    margin-bottom: 70px;
+}
+
+.contact #col h1{
+    color: white;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.contact #col p{
+    font-size: 15px;
+    color: white;
+    margin-top: 30px;
+    margin-left: 13px;
+}
+
+
+@media (min-width:576px) and (max-width:767.99px) {
+.contact .container{
+    background: white;
+}
+
+#col{
+width: 100%;
+background: #b3754d;
+}
+
+.contact{
+    height: 150vh;
+}
+
+}
+
+@media (min-width:320px) and (max-width:575.99px) {
+.contact input{
+   width: 250px;
+}
+
+}
+
+
+/* contact end */
